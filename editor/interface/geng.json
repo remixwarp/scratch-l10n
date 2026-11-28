@@ -185,6 +185,13 @@
   "gui.soundEditor.copyToNew": "新拷贝",
   "gui.soundEditor.delete": "删除",
   "gui.soundEditor.save": "保存",
+  "gui.soundEditor.studio.editorAriaLabel": "声音编辑器",
+  "gui.soundEditor.studio.iframeTitle": "音频工作室",
+  "gui.soundEditor.studio.pulsegrid": "Pulsegrid",
+  "gui.soundEditor.studio.scratch": "Scratch",
+  "gui.soundEditor.studio.selectEditor": "用 Scratch、Pulsegrid 或 Sonora 编辑当前声音",
+  "gui.soundEditor.studio.sonora": "Sonora",
+
   "gui.soundEditor.undo": "撤销",
   "gui.soundEditor.redo": "重做",
   "gui.soundEditor.faster": "快一点",

@@ -185,6 +185,13 @@
     "gui.soundEditor.copyToNew": "Copy to New",
     "gui.soundEditor.delete": "Delete",
     "gui.soundEditor.save": "Save",
+    "gui.soundEditor.studio.editorAriaLabel": "Audio editor",
+    "gui.soundEditor.studio.iframeTitle": "Audio Studio",
+    "gui.soundEditor.studio.pulsegrid": "Pulsegrid",
+    "gui.soundEditor.studio.scratch": "Scratch",
+    "gui.soundEditor.studio.selectEditor": "Edit the current sound in Scratch, Pulsegrid or Sonora",
+    "gui.soundEditor.studio.sonora": "Sonora",
+
     "gui.soundEditor.undo": "Undo",
     "gui.soundEditor.redo": "Redo",
     "gui.soundEditor.faster": "Faster",
